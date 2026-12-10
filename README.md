@@ -8,6 +8,10 @@
 
 <br>
 
+Je m'intéresse à l'apprentissage profond et à l'analyse de données, en particulier appliqués à des sources historiques et à des données peu exploitées. Je développe mes projets de la préparation des données jusqu'à l'application finale.
+
+<br>
+
 ## Projets
 
 ### [Solitreo-HTR](https://github.com/benadond/Solitreo-HTR)
