@@ -20,7 +20,7 @@ Reconnaissance d'écriture manuscrite pour le solitreo, l'écriture cursive du j
 
 ### [Famiya](https://github.com/benadond/Famiya)
 Application web de généalogie collaborative : arbre interactif, gestion des droits par rôle, détection de correspondances entre arbres, import et export GEDCOM, transcription d'actes assistée par IA.
-<br>`Flask` `SQLAlchemy` `SQLite` `JavaScript`
+<br>`Flask` `SQLAlchemy` `SQLite`
 
 ### [Le tribut de la Grande Guerre](https://github.com/benadond/dataproject)
 Tableau de bord interactif sur les pertes de la Première Guerre mondiale par commune, rapportées à la population de 1911. Projet en binôme, ESIEE Paris.
@@ -34,7 +34,7 @@ Application de gestion de parties de jeu de rôle avec base de données relation
 
 ## Compétences
 
-**Langages** : Python, SQL, JavaScript, HTML / CSS
+**Langages** : Python, SQL, HTML / CSS
 <br>**Data et IA** : PyTorch, pandas, Plotly, Dash
 <br>**Web et bases de données** : Flask, SQLAlchemy, PostgreSQL, SQLite
 <br>**Outils** : Git, Linux
