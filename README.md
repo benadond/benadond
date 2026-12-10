@@ -1,26 +1,48 @@
-## Bonjour, je suis David Benadon
+<h1 align="center">David Benadon</h1>
 
-Étudiant ingénieur en **Data Science & Intelligence Artificielle** à l'ESIEE Paris.
+<p align="center">
+  Étudiant ingénieur en Data Science & IA à l'ESIEE Paris
+  <br>
+  <a href="https://www.linkedin.com/in/david-benadon-ab8424383">LinkedIn</a>
+</p>
 
-J'aime construire des projets de bout en bout : collecter et nettoyer les données, entraîner un modèle, puis en faire un outil que l'on peut vraiment utiliser. Beaucoup de mes projets partent d'un intérêt pour l'histoire et les archives, et des données qu'on ne sait pas encore exploiter.
+<br>
 
-### Projets
+Tout a commencé avec la généalogie. En remontant l'histoire de ma famille, je suis tombé sur des milliers de pages d'archives de Salonique écrites en solitreo, une écriture que plus grand monde ne sait lire. Aucun logiciel ne pouvait m'aider, alors j'ai entraîné mon propre modèle.
 
-| Projet | Description | Technologies |
-|---|---|---|
-| [**Solitreo-HTR**](https://github.com/benadond/Solitreo-HTR) | Reconnaissance d'écriture manuscrite pour le solitreo, l'écriture cursive du judéo-espagnol, que presque plus personne ne sait lire et qu'aucun OCR ne prend en charge. Réseau CTC affiné sur un petit corpus annoté à la main, décodage guidé par un modèle de langue ladino. | PyTorch, Kraken, CTC |
-| [**Le tribut de la Grande Guerre**](https://github.com/benadond/dataproject) | Tableau de bord interactif qui cartographie, commune par commune, la part de soldats morts pour la France rapportée à la population de 1911. Pipeline de données complet et analyse villes contre campagnes. Projet en binôme. | Dash, Plotly, Folium, pandas |
-| [**Famiya**](https://github.com/benadond/Famiya) | Application web de généalogie collaborative : arbre interactif, partage par rôles, détection des ancêtres communs entre arbres, import et export GEDCOM, transcription d'actes anciens par IA. | Flask, SQLAlchemy, D3, Leaflet |
-| [**Jeu de Rôles**](https://github.com/benadond/jeu-de-role) | Application de gestion de parties de jeu de rôle sur table : création de personnages selon les règles du jeu, tableau de bord du maître du jeu, base de données relationnelle conçue de zéro. Projet en binôme. | Flask, PostgreSQL, SQL |
+Depuis, c'est un peu ma façon de travailler : partir d'un vrai problème, aller chercher les données, et pousser le projet jusqu'à quelque chose qui marche pour de vrai.
 
-### Compétences
+<br>
 
-- **Langages** : Python, SQL, JavaScript, HTML / CSS
-- **Machine learning** : PyTorch, apprentissage profond, reconnaissance d'écriture (HTR), modèles de langue, évaluation de modèles
-- **Data** : pandas, visualisation (Plotly, Dash, Folium), nettoyage et préparation de données
-- **Web et bases de données** : Flask, SQLAlchemy, PostgreSQL, SQLite
-- **Outils** : Git, Linux, uv, tests automatisés
+## Ce sur quoi je travaille
 
-### Me contacter
+### [Solitreo-HTR](https://github.com/benadond/Solitreo-HTR)
+Un modèle de reconnaissance d'écriture pour le solitreo, l'écriture cursive du judéo-espagnol. Pas de dataset existant, donc tout est parti de lignes que j'ai annotées à la main. Aujourd'hui il lit 86 % des caractères sur des documents qu'il n'a jamais vus.
+<br>`PyTorch` `Kraken` `CTC` `modèles de langue`
 
-[LinkedIn](https://www.linkedin.com/in/david-benadon-ab8424383)
+### [Famiya](https://github.com/benadond/Famiya)
+L'application de généalogie que j'aurais aimé avoir : un arbre à plusieurs mains, qui repère tout seul les ancêtres en commun avec d'autres familles et aide à déchiffrer les actes anciens.
+<br>`Flask` `SQLAlchemy` `D3` `Leaflet`
+
+### [Le tribut de la Grande Guerre](https://github.com/benadond/dataproject)
+Combien chaque commune de France a-t-elle perdu en 14-18 ? Une carte interactive qui rapporte les morts pour la France à la population de 1911, et qui compare les villes et les campagnes. Fait en binôme.
+<br>`Dash` `Plotly` `Folium` `pandas`
+
+### [Jeu de Rôles](https://github.com/benadond/jeu-de-role)
+Notre premier vrai projet de base de données : une appli pour gérer des parties de jeu de rôle, avec les personnages, les règles et le tableau de bord du maître du jeu. Fait en binôme.
+<br>`Flask` `PostgreSQL` `SQL`
+
+<br>
+
+## Ma boîte à outils
+
+**Au quotidien** : Python, SQL, Git, Linux
+<br>**Pour les modèles** : PyTorch, pandas
+<br>**Pour le web** : Flask, SQLAlchemy, PostgreSQL, JavaScript
+<br>**Pour montrer les données** : Plotly, Dash, Folium
+
+<br>
+
+<p align="center">
+  Toujours partant pour parler data, IA ou archives qui prennent la poussière.
+</p>
