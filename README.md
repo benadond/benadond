@@ -27,7 +27,7 @@ Tableau de bord interactif sur les pertes de la Première Guerre mondiale par co
 <br>`Dash` `Plotly` `Folium` `pandas`
 
 ### [Jeu de Rôles](https://github.com/benadond/jeu-de-role)
-Application de gestion de parties de jeu de rôle avec base de données relationnelle : personnages, règles, compétences, tableau de bord du maître du jeu. Projet en binôme.
+Application de gestion de parties de jeu de rôle avec base de données relationnelle : personnages, règles, compétences, tableau de bord du maître du jeu. Projet en binôme, Université Gustave Eiffel.
 <br>`Flask` `PostgreSQL` `SQL`
 
 <br>
